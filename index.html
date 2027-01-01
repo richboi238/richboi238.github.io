@@ -10,14 +10,14 @@
 -->
 <script>
 window.LINKS = {
-  DESIRE:    "https://www.youtube.com/watch?v=RYZUHjAITCc",                              // endless 的首播 / MV（上架後可改成正式 MV 連結）
-  endlessSpotify:  "https://open.spotify.com/album/3Pwj9uKQ5cH6lVzeUKHSTO",    // endless 的 Spotify 單曲
-  endlessApple:    "https://music.apple.com/tw/artist/richboi/1543181386",     // endless 的 Apple Music（上架後換成單曲連結）
+  newSingle:  "https://www.youtube.com/watch?v=RYZUHjAITCc",               // DESIRE 的 WATCH MV
+  desireSpotify:   "https://open.spotify.com/artist/1iO6XAWIpev0bKZnIcpG7L",   // DESIRE 的 Spotify（單曲連結出來後替換）
+  desireApple:     "https://music.apple.com/tw/album/desire-single/6849153416", // DESIRE 的 Apple Music
   stayLit:    "https://youtu.be/yFa48fvol10",                              // Stay Lit 的 LISTEN NOW
   stayLitSpotify:  "https://open.spotify.com/artist/1iO6XAWIpev0bKZnIcpG7L",   // Stay Lit 的 Spotify
-  stayLitApple:    "https://music.apple.com/tw/artist/richboi/1543181386",     // Stay Lit 的 Apple Music
+  stayLitApple:    "https://music.apple.com/tw/album/stay-lit-single/6796667547",     // Stay Lit 的 Apple Music
   coldTape:   "https://open.spotify.com/album/4y7lbmkE8RVe2PzXycoKhe",     // Cold Tape 的 LISTEN NOW
-  coldTapeApple:   "https://music.apple.com/tw/artist/richboi/1543181386",     // Cold Tape 的 Apple Music
+  coldTapeApple:   "https://music.apple.com/tw/album/cold-tape-single/6778802376",     // Cold Tape 的 Apple Music
   instagram:  "https://www.instagram.com/richboi238",                      // Instagram
   youtube:    "https://www.youtube.com/@richboi238",                       // YouTube 頻道
   spotify:    "https://open.spotify.com/artist/1iO6XAWIpev0bKZnIcpG7L",    // Spotify 藝人頁
@@ -64,11 +64,11 @@ a{color:inherit;text-decoration:none}
 .releases .wrap{padding-block:clamp(3rem,8vw,5rem) clamp(4rem,10vw,6rem)}
 .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(3.5rem,6vw,4.5rem) clamp(1.5rem,4vw,3rem);width:100%}
 .rel{display:grid;gap:1.4rem;justify-items:center;min-width:0}
+.featured{display:grid;gap:1.4rem;justify-items:center;width:100%;padding-bottom:clamp(3.5rem,8vw,5rem);margin-bottom:clamp(3.5rem,8vw,5rem);border-bottom:1px solid rgba(11,12,15,.15)}
+.featured .tag{font-family:var(--f-mono);font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;opacity:.6}
+.featured h2{margin:0;font-size:clamp(1.8rem,5vw,2.6rem)}
 .rel img{display:block;width:100%;height:auto;max-width:100%;aspect-ratio:1;object-fit:cover}
 .rel h2{margin:0;font-size:clamp(1.3rem,3.4vw,1.8rem);color:var(--ink)}
-.rel.new{grid-column:1/-1;gap:1.2rem;padding-bottom:clamp(2rem,5vw,3rem);border-bottom:1px solid var(--grey-2)}
-.rel.new h2{font-size:clamp(2.2rem,8vw,4.2rem)}
-.tag{margin:0;font-family:var(--f-mono);font-size:.74rem;letter-spacing:.18em;text-transform:uppercase;color:#4A4F57}
 .listen{font-family:var(--f-mono);font-size:.8rem;letter-spacing:.18em;text-transform:uppercase;padding:.75rem 1.4rem;border:1px solid var(--ink);color:var(--ink);transition:background .2s,color .2s}
 .listen:hover{background:var(--ink);color:var(--grey)}
 
@@ -98,22 +98,22 @@ footer .wrap{padding-block:1.4rem;font-family:var(--f-mono);font-size:.7rem;lett
 
   <section class="releases" id="music">
     <div class="wrap">
+      <article class="featured">
+        <span class="tag">New Single · MV</span>
+        <h2 class="goth">DESIRE</h2>
+        <a class="listen" data-link="newSingle" href="https://www.youtube.com/watch?v=RYZUHjAITCc" target="_blank" rel="noopener">Watch MV</a>
+        <div class="sm">
+          <a data-link="desireSpotify" href="https://open.spotify.com/artist/1iO6XAWIpev0bKZnIcpG7L" target="_blank" rel="noopener">Spotify</a>
+          <a data-link="desireApple" href="https://music.apple.com/tw/album/desire-single/6849153416" target="_blank" rel="noopener">Apple Music</a>
+        </div>
+      </article>
       <div class="grid">
-        <article class="rel new">
-          <p class="tag">New single · Premiere</p>
-          <h2 class="goth">endless</h2>
-          <a class="listen" data-link="endless" href="https://youtu.be/HTPK18vUCFI" target="_blank" rel="noopener">Watch premiere</a>
-          <div class="sm">
-            <a data-link="endlessSpotify" href="https://open.spotify.com/album/3Pwj9uKQ5cH6lVzeUKHSTO" target="_blank" rel="noopener">Spotify</a>
-            <a data-link="endlessApple" href="https://music.apple.com/tw/artist/richboi/1543181386" target="_blank" rel="noopener">Apple Music</a>
-          </div>
-        </article>
         <article class="rel">
           <h2 class="goth">Stay Lit</h2>
           <a class="listen" data-link="stayLit" href="https://youtu.be/yFa48fvol10" target="_blank" rel="noopener">Listen now</a>
           <div class="sm">
             <a data-link="stayLitSpotify" href="https://open.spotify.com/artist/1iO6XAWIpev0bKZnIcpG7L" target="_blank" rel="noopener">Spotify</a>
-            <a data-link="stayLitApple" href="https://music.apple.com/tw/artist/richboi/1543181386" target="_blank" rel="noopener">Apple Music</a>
+            <a data-link="stayLitApple" href="https://music.apple.com/tw/album/stay-lit-single/6796667547" target="_blank" rel="noopener">Apple Music</a>
           </div>
         </article>
         <article class="rel">
@@ -121,7 +121,7 @@ footer .wrap{padding-block:1.4rem;font-family:var(--f-mono);font-size:.7rem;lett
           <a class="listen" data-link="coldTape" href="https://open.spotify.com/album/4y7lbmkE8RVe2PzXycoKhe" target="_blank" rel="noopener">Listen now</a>
           <div class="sm">
             <a data-link="coldTape" href="https://open.spotify.com/album/4y7lbmkE8RVe2PzXycoKhe" target="_blank" rel="noopener">Spotify</a>
-            <a data-link="coldTapeApple" href="https://music.apple.com/tw/artist/richboi/1543181386" target="_blank" rel="noopener">Apple Music</a>
+            <a data-link="coldTapeApple" href="https://music.apple.com/tw/album/cold-tape-single/6778802376" target="_blank" rel="noopener">Apple Music</a>
           </div>
         </article>
       </div>
